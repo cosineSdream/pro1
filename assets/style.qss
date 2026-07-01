@@ -1,0 +1,62 @@
+/* 深色主题样式 */
+QMainWindow {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+QWidget {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    font-size: 14px;
+}
+QTreeWidget {
+    background-color: #181825;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    alternate-background-color: #1e1e2e;
+}
+QTreeWidget::item:selected {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+}
+QScrollArea {
+    border: none;
+}
+QLabel#titleLabel {
+    font-size: 18px;
+    font-weight: bold;
+    color: #f5c2e7;
+}
+QLabel#formulaLabel {
+    background-color: #313244;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #45475a;
+}
+QPushButton {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+QPushButton:hover {
+    background-color: #45475a;
+}
+QSlider::groove:horizontal {
+    height: 6px;
+    background: #45475a;
+    border-radius: 3px;
+}
+QSlider::handle:horizontal {
+    background: #89b4fa;
+    width: 16px;
+    margin: -5px 0;
+    border-radius: 8px;
+}
+QComboBox {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    padding: 4px;
+    border-radius: 4px;
+}

@@ -1,0 +1,78 @@
+{
+  "categories": [
+    {
+      "name": "Limits",
+      "topics": [
+        {
+          "title": "Definition of a Limit",
+          "formula": "\\lim_{x \\to a} f(x) = L",
+          "explanation": "The limit of f(x) as x approaches a is L if f(x) can be made arbitrarily close to L by taking x sufficiently close to a (but not equal to a).",
+          "image": null
+        },
+        {
+          "title": "Limit Laws",
+          "formula": "\\lim_{x \\to a} [f(x) + g(x)] = \\lim_{x \\to a} f(x) + \\lim_{x \\to a} g(x)",
+          "explanation": "The limit of a sum is the sum of the limits, provided both limits exist.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "name": "Derivatives",
+      "topics": [
+        {
+          "title": "Derivative Definition",
+          "formula": "f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}",
+          "explanation": "The derivative is the instantaneous rate of change, defined as the limit of the difference quotient.",
+          "image": null
+        },
+        {
+          "title": "Power Rule",
+          "formula": "\\frac{d}{dx} x^n = n x^{n-1}",
+          "explanation": "For any real number n, the derivative of x raised to the power n is n times x raised to the power n-1.",
+          "image": null
+        },
+        {
+          "title": "Product Rule",
+          "formula": "\\frac{d}{dx}[u(x)v(x)] = u'(x)v(x) + u(x)v'(x)",
+          "explanation": "The derivative of a product of two functions.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "name": "Integrals",
+      "topics": [
+        {
+          "title": "Fundamental Theorem of Calculus (Part 1)",
+          "formula": "\\frac{d}{dx} \\int_a^x f(t) dt = f(x)",
+          "explanation": "The derivative of the integral function recovers the original integrand.",
+          "image": null
+        },
+        {
+          "title": "Fundamental Theorem of Calculus (Part 2)",
+          "formula": "\\int_a^b f(x) dx = F(b) - F(a)",
+          "explanation": "The definite integral can be evaluated using any antiderivative F of f.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "name": "Series",
+      "topics": [
+        {
+          "title": "Geometric Series",
+          "formula": "\\sum_{n=0}^{\\infty} ar^n = \\frac{a}{1-r}, |r| < 1",
+          "explanation": "A geometric series converges to a/(1-r) if the absolute value of the common ratio r is less than 1.",
+          "image": null
+        },
+        {
+          "title": "Taylor Series Expansion",
+          "formula": "f(x) = \\sum_{n=0}^{\\infty} \\frac{f^{(n)}(a)}{n!} (x-a)^n",
+          "explanation": "A function can be expressed as an infinite sum of terms calculated from its derivatives at a single point.",
+          "image": null
+        }
+      ]
+    }
+  ]
+}
